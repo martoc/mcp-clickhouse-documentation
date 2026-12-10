@@ -36,10 +36,10 @@ Use the pre-built container with documentation already indexed:
 
 ```bash
 # Pull the latest image
-docker pull martoc/mcp-clickhouse-documentation:latest
+docker pull ghcr.io/martoc/mcp-clickhouse-documentation:latest
 
 # Test the server
-docker run --rm -i martoc/mcp-clickhouse-documentation:latest
+docker run --rm -i ghcr.io/martoc/mcp-clickhouse-documentation:latest
 ```
 
 **Advantages:**
@@ -89,7 +89,7 @@ Add the server configuration:
         "run",
         "--rm",
         "-i",
-        "martoc/mcp-clickhouse-documentation:latest"
+        "ghcr.io/martoc/mcp-clickhouse-documentation:latest"
       ]
     }
   }
