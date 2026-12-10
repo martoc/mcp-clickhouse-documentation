@@ -53,10 +53,10 @@ Run the pre-built container with indexed documentation:
 
 ```bash
 # Pull the image
-docker pull martoc/mcp-clickhouse-documentation:latest
+docker pull ghcr.io/martoc/mcp-clickhouse-documentation:latest
 
 # Run the server
-docker run --rm -i martoc/mcp-clickhouse-documentation:latest
+docker run --rm -i ghcr.io/martoc/mcp-clickhouse-documentation:latest
 ```
 
 **MCP Configuration for Docker:**
@@ -70,7 +70,7 @@ docker run --rm -i martoc/mcp-clickhouse-documentation:latest
         "run",
         "--rm",
         "-i",
-        "martoc/mcp-clickhouse-documentation:latest"
+        "ghcr.io/martoc/mcp-clickhouse-documentation:latest"
       ]
     }
   }
@@ -258,7 +258,7 @@ The Docker image includes a pre-indexed documentation database for immediate use
 make docker-build
 
 # Or manually
-docker build -t martoc/mcp-clickhouse-documentation:latest .
+docker build -t ghcr.io/martoc/mcp-clickhouse-documentation:latest .
 ```
 
 **Multi-stage build process:**
@@ -269,12 +269,12 @@ docker build -t martoc/mcp-clickhouse-documentation:latest .
 
 ```bash
 # Tag with version
-docker tag martoc/mcp-clickhouse-documentation:latest \
-  martoc/mcp-clickhouse-documentation:v0.3.0
+docker tag ghcr.io/martoc/mcp-clickhouse-documentation:latest \
+  ghcr.io/martoc/mcp-clickhouse-documentation:v0.3.0
 
-# Push to Docker Hub
-docker push martoc/mcp-clickhouse-documentation:latest
-docker push martoc/mcp-clickhouse-documentation:v0.3.0
+# Push to the GitHub Container Registry
+docker push ghcr.io/martoc/mcp-clickhouse-documentation:latest
+docker push ghcr.io/martoc/mcp-clickhouse-documentation:v0.3.0
 ```
 
 ### Container Features
